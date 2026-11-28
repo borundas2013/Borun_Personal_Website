@@ -6,7 +6,7 @@ The eleven top-level HTML pages are ready for static hosting. Visitors can read 
 
 Edit the relevant records in data/publications.json, data/research.json, or data/news.json. A publication's category determines its filter. Keep a submission under review until acceptance is confirmed. Dates referring to future conference venues are labeled accordingly.
 
-Edit build.mjs for teaching, experience, awards, contact, and page structure. Edit assets/style.css for the layout. To replace the photograph placeholder, add assets/profile.jpg with a square portrait.
+Edit build.mjs for teaching, experience, awards, contact, and page structure. Edit assets/style.css for the layout. To replace the photograph placeholder, replace images/profile_pic.jpg with your new portrait.
 
 Run `node build.mjs` from the project directory after each edit. It refreshes the root HTML pages and assembles the Sites deployment in dist/. Preview with `python -m http.server 8000 --bind 127.0.0.1` and visit http://127.0.0.1:8000. Check the mobile menu, filters, and changed pages.
 
