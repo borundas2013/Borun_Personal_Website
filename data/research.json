@@ -1,0 +1,110 @@
+{
+  "themes": [
+    [
+      "Generation & decision-making",
+      "How can a model plan a design when satisfying one constraint changes its ability to meet another?"
+    ],
+    [
+      "Feedback & evaluation",
+      "When a model earns a higher reward, does an independent evaluator also find a better candidate?"
+    ],
+    [
+      "Reliability & generalization",
+      "With sparse data and costly experiments, what evidence justifies pursuing a prediction?"
+    ]
+  ],
+  "contributions": [
+    [
+      "Constraint-aware generative modeling",
+      "I conditioned a variational autoencoder on reactive functional groups to generate pairs of molecular building blocks for thermoset shape-memory polymers. This gave chemical compatibility an explicit role in inverse design.",
+      [
+        "Generative Design of Thermoset"
+      ]
+    ],
+    [
+      "Prompt2Poly",
+      "I developed a dialogue-based language model that lets a researcher specify target properties, introduce chemical constraints, and refine polymer candidates over successive turns.",
+      [
+        "Prompt2Poly"
+      ]
+    ],
+    [
+      "Reward-guided learning",
+      "I compare reinforcement learning with supervised fine-tuning and sampling-based selection. The question is when reward optimization improves chemical validity, novelty, and independently evaluated properties, and how those trade-offs depend on the model.",
+      [
+        "RePolyGen",
+        "Capability Trade-offs"
+      ]
+    ],
+    [
+      "Verification and validation of PINNs",
+      "In a published mini review, we examined how structural-dynamics studies test physics-informed neural networks. We considered vibration histories, spectral fidelity, and independent reference solutions as evidence for the reliability of a predicted response.",
+      [
+        "Beyond Governing-Equation"
+      ]
+    ]
+  ],
+  "projects": [
+    [
+      "Process reward learning",
+      "Generative AI",
+      "How can intermediate design decisions receive feedback when they have no ground-truth labels?",
+      "A planner chooses the reaction family, rigidity, functionality, flexibility, and composition. A completer generates candidates from each plan. I use their chemical validity and property alignment to estimate which decisions helped.",
+      [
+        "From Planning Steps"
+      ]
+    ],
+    [
+      "PolyPair",
+      "Materials learning",
+      "Which component interactions can a model recover from a sparsely measured set of pairs?",
+      "I investigate when measurements distinguish the effect of a single monomer from the effect of pairing it with another. I study how coverage and the choice of additional measurements affect that distinction.",
+      []
+    ],
+    [
+      "RePair-Gen",
+      "Generative AI",
+      "Can a model revise a candidate while preserving its reactive chemistry?",
+      "I am developing a dual-graph generative flow network for revising polymer building blocks. I also study whether revisions learned for one-way shape-memory polymers transfer to two-way systems.",
+      []
+    ],
+    [
+      "Physics-informed machine learning",
+      "Scientific evaluation",
+      "When does a physics-informed model reproduce the dynamics that matter?",
+      "I investigate forward structural-response predictions and their agreement with reference solutions, including long-horizon vibration and modal behavior.",
+      []
+    ]
+  ],
+  "directions": [
+    [
+      "Scientific candidate reliability",
+      "How should we prioritize candidates for validation when evaluators disagree? I want to study how uncertainty and independent evidence can inform that decision across materials discovery, protein design, and drug discovery.",
+      []
+    ],
+    [
+      "Decision-guided generation",
+      "Building on process reward learning, I want to identify promising design strategies before generating candidates and test whether those decisions transfer to new scientific tasks.",
+      []
+    ],
+    [
+      "Agentic AI for science",
+      "I am exploring how tool-augmented agents can use property predictions and independent checks to revise a design, recognize a failed decision, or request more evidence.",
+      []
+    ],
+    [
+      "Scientific image analysis",
+      "My past projects include face-mask detection, wound segmentation from photographs, and storm wind-speed prediction from images. I am interested in how image quality and limited reference data affect model evaluation.",
+      [
+        "Reference-Free"
+      ]
+    ],
+    [
+      "Trustworthy healthcare AI",
+      "I am interested in clinical decision support and human oversight. My current work in telesurgery reviews the available evidence, integration challenges, and evaluation priorities for AI-assisted surgical systems.",
+      [
+        "Artificial Intelligence for Telesurgery"
+      ]
+    ]
+  ]
+}
