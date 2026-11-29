@@ -1,3 +1,13 @@
+// A file preview needs the explicit index filename that web servers resolve automatically.
+if (location.protocol === 'file:') {
+ for (const link of document.querySelectorAll('a[href]')) {
+  const url = new URL(link.href);
+  if (url.protocol === 'file:' && url.pathname.endsWith('/')) {
+   url.pathname += 'index.html';
+   link.href = url.href;
+  }
+ }
+}
 const panel = document.getElementById('sidepanel');
 const toggle = document.querySelector('.drawer-toggle');
 const compact = matchMedia('(max-width: 900px)');

@@ -100,6 +100,9 @@ for(const [key,title] of Object.entries(pages)){
   + navLinks(['contact']);
  const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Borun Das researches reliable generative AI and machine learning for materials design at UL Lafayette."><meta property="og:title" content="${title} · Borun Das"><meta property="og:type" content="website"><title>${title} · Borun Das</title><script>
 (() => {
+ if (location.protocol !== 'file:' && location.pathname.endsWith('/index.html')) {
+  history.replaceState(null, '', './' + location.search + location.hash);
+ }
  let theme;
  try { theme = localStorage.getItem('borun-theme'); } catch {}
  if (theme !== 'dark' && theme !== 'light') {
@@ -119,6 +122,25 @@ for(const [key,title] of Object.entries(pages)){
    ? match
    : prefix + href + '" target="_blank" rel="noopener"';
  });
- fs.writeFileSync(key+'.html',html);fs.writeFileSync('dist/'+key+'.html',html);
+ const root = key === 'index' ? './' : '../';
+ const pageHtml = html
+  .replace(/href="([a-z]+)\.html(?=["?#])/g, (match, page) => {
+   if (!(page in pages)) return match;
+   return 'href="' + root + (page === 'index' ? '' : page + '/');
+  })
+  .replace(/(href|src)="(assets|images)\//g, '$1="' + root + '$2/');
+ const directory = key === 'index' ? '' : key;
+ for (const output of ['.', 'dist']) {
+  const destination = path.join(output, directory);
+  fs.mkdirSync(destination, {recursive:true});
+  fs.writeFileSync(path.join(destination, 'index.html'), pageHtml);
+  if (directory) {
+   const redirect = `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>${title} · Borun Das</title><script>
+const target = './${key}/' + (location.protocol === 'file:' ? 'index.html' : '');
+location.replace(target + location.search + location.hash);
+</script><meta http-equiv="refresh" content="0;url=./${key}/"></head><body><a href="./${key}/">Open ${title}</a></body></html>`;
+   fs.writeFileSync(path.join(output, key + '.html'), redirect);
+  }
+ }
 }
 fs.cpSync('assets','dist/assets',{recursive:true});
