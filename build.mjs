@@ -98,13 +98,27 @@ for(const [key,title] of Object.entries(pages)){
   + submenu('Academic profile',['experience','teaching','service','awards'])
   + submenu('News &amp; media',['news','gallery','blog'])
   + navLinks(['contact']);
- const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><base target="_blank"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Borun Das researches reliable generative AI and machine learning for materials design at UL Lafayette."><meta property="og:title" content="${title} · Borun Das"><meta property="og:type" content="website"><title>${title} · Borun Das</title><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head><body><a class="skip" href="#main" target="_self">Skip to content</a><header class="mobile-header"><button class="drawer-toggle" aria-controls="sidepanel" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button><a href="index.html">Borun Das</a></header>
+ const html=`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Borun Das researches reliable generative AI and machine learning for materials design at UL Lafayette."><meta property="og:title" content="${title} · Borun Das"><meta property="og:type" content="website"><title>${title} · Borun Das</title><script>
+(() => {
+ let theme;
+ try { theme = localStorage.getItem('borun-theme'); } catch {}
+ if (theme !== 'dark' && theme !== 'light') {
+  theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+ }
+ document.documentElement.dataset.theme = theme;
+})();
+</script><link rel="stylesheet" href="assets/style.css"><script src="assets/site.js" defer></script></head><body><a class="skip" href="#main" target="_self">Skip to content</a><header class="mobile-header"><button class="drawer-toggle" aria-controls="sidepanel" aria-expanded="false"><span aria-hidden="true">☰</span> Menu</button><a href="index.html">Borun Das</a></header>
 <dialog open id="sidepanel" aria-label="Site menu">
 <button class="drawer-close" aria-label="Close menu">×</button>
 <div class="avatar">${portrait}</div><div class="sidebar-name">Borun Das</div>
 <nav aria-label="Main navigation">${nav}${cvLink}</nav>
 <button class="theme" type="button" aria-label="Toggle dark mode" aria-pressed="false">Dark mode</button>
-</dialog><main id="main" tabindex="-1">${contents[key]}</main></body></html>`;
+</dialog><main id="main" tabindex="-1">${contents[key]}</main></body></html>`.replace(/(<a\b[^>]*? href=")(https?:\/\/[^"]+)"/gi, (match, prefix, href) => {
+  const host = new URL(href).hostname;
+  return ['borundas.com', 'www.borundas.com'].includes(host)
+   ? match
+   : prefix + href + '" target="_blank" rel="noopener"';
+ });
  fs.writeFileSync(key+'.html',html);fs.writeFileSync('dist/'+key+'.html',html);
 }
 fs.cpSync('assets','dist/assets',{recursive:true});

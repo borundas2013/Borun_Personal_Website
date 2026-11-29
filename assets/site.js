@@ -66,9 +66,7 @@ function setTheme(dark){
  theme.setAttribute('aria-pressed', String(dark));
  theme.textContent = dark ? 'Light mode' : 'Dark mode';
 }
-let storedTheme;
-try { storedTheme = localStorage.getItem('borun-theme'); } catch {}
-setTheme(storedTheme ? storedTheme==='dark' : matchMedia('(prefers-color-scheme: dark)').matches);
+setTheme(document.documentElement.dataset.theme === 'dark');
 theme.addEventListener('click',()=>{
  setTheme(document.documentElement.dataset.theme!=='dark');
  try {localStorage.setItem('borun-theme',document.documentElement.dataset.theme);} catch {}
