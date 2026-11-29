@@ -1,0 +1,14 @@
+[
+  {
+    "src": "images/gallery/publications.png",
+    "alt": "Publication timeline from January 2025 to November 2026, covering polymer generation, Prompt2Poly, and physics-informed model validation.",
+    "title": "Three journal publications",
+    "caption": "My doctoral work spans the generation of polymer candidates and the evaluation of scientific predictions."
+  },
+  {
+    "src": "images/profile_pic.jpg",
+    "alt": "Portrait of Borun Das",
+    "title": "Borun Das",
+    "caption": "Computer Science Ph.D. candidate and Doctoral Completion Fellow at the University of Louisiana at Lafayette."
+  }
+]

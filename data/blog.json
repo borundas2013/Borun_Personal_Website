@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Why Independent Evaluation Matters in Generative Materials Design",
+    "date": "November 2026",
+    "tags": ["Generative AI", "Evaluation", "Scientific ML"],
+    "summary": "A short research note on why higher training reward does not automatically guarantee better polymer candidates—and how independent property predictors help catch reward hacking.",
+    "body": [
+      "When training language models or reinforcement-learning agents to propose molecular building blocks, it is tempting to judge progress by the training reward alone. In multi-constraint materials design, however, optimizing one target such as glass-transition temperature can quietly degrade chemical validity or rubbery modulus.",
+      "Evaluating generated candidates with an independent property predictor—and checking chemical compatibility explicitly—reveals trade-offs between model scale, reward formulation, and sampling-based selection. This demo post can be edited or replaced in data/blog.json."
+    ]
+  },
+  {
+    "title": "From Dialogue to Molecules: Reflections on Prompt2Poly",
+    "date": "October 2025",
+    "tags": ["LLMs", "Materials Design", "Polymer Chemistry"],
+    "summary": "How framing thermoset shape-memory polymer design as an iterative conversation lets researchers refine property targets and chemical constraints step by step.",
+    "body": [
+      "Materials scientists rarely specify every design constraint in a single shot. In Prompt2Poly, we explored how a dialogue-based large language model can accept natural-language property goals and revise molecular building blocks across follow-up turns.",
+      "Combining conversational specification with domain-aware chemical constraints turned inverse design into an interactive workflow rather than a one-way black box. Replace or expand this demo entry anytime in data/blog.json."
+    ]
+  }
+]

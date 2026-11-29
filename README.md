@@ -1,10 +1,10 @@
 # Borun Das â€” Academic Website
 
-The eleven pages are ready for static hosting. Visitors can read the full site without a build process. The update script uses Node.js and has no package dependencies.
+The nine pages are ready for static hosting. Visitors can read the full site without a build process. The update script uses Node.js and has no package dependencies.
 
 ## Update content
 
-Edit the relevant records in data/publications.json, data/research.json, or data/news.json. A publication's category determines its filter. Keep a submission under review until acceptance is confirmed. Dates referring to future conference venues are labeled accordingly.
+Edit the relevant records in data/publications.json, data/research.json, data/news.json, data/blog.json, or data/gallery.json. A publication's category determines its filter. Keep a submission under review until acceptance is confirmed. Dates referring to future conference venues are labeled accordingly.
 
 Edit build.mjs for teaching, experience, awards, contact, and page structure. Edit assets/style.css for the layout. To replace the photograph placeholder, replace images/profile_pic.jpg with your new portrait.
 

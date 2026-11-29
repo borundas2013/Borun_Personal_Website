@@ -6,7 +6,9 @@
     "year": "2026",
     "category": "Journal article",
     "doi": "10.3389/fmech.2026.1979675",
-    "summary": "We reviewed how researchers verify and validate physics-informed neural networks for structural vibration. We examined evidence that matters to an engineer using the prediction, including whether the model reproduces vibration frequencies and stays accurate over time."
+    "selected": true,
+    "summary": "We reviewed how researchers verify and validate physics-informed neural networks for structural vibration. We examined evidence that matters to an engineer using the prediction, including whether the model reproduces vibration frequencies and stays accurate over time.",
+    "bibtex": "@article{das2026beyond,\n  author  = {Das, Borun and Bulbul, Abir Nag},\n  title   = {Beyond Governing-Equation Residuals: Verification and Validation of Physics-Informed Neural Networks for Forward Structural-Dynamic Response Prediction},\n  journal = {Frontiers in Mechanical Engineering},\n  volume  = {12},\n  year    = {2026},\n  doi     = {10.3389/fmech.2026.1979675}\n}"
   },
   {
     "title": "Prompt2Poly: Ask, Specify, Create — A Dialogue-Based Large Language Model for Targeted TSMP Design",
@@ -15,7 +17,10 @@
     "year": "2025",
     "category": "Journal article",
     "doi": "10.1039/D5PY00921A",
-    "summary": "A researcher can ask for a polymer with particular properties in ordinary language and refine the request in a follow-up turn. Prompt2Poly connects that dialogue to the generation of molecular building blocks under chemical constraints."
+    "highlight": "Front Cover",
+    "selected": true,
+    "summary": "A researcher can ask for a polymer with particular properties in ordinary language and refine the request in a follow-up turn. Prompt2Poly connects that dialogue to the generation of molecular building blocks under chemical constraints.",
+    "bibtex": "@article{das2025prompt2poly,\n  author  = {Das, Borun and Peters, Andrew and Li, Guoqiang and Hei, Xiali},\n  title   = {Prompt2Poly: Ask, Specify, Create --- A Dialogue-Based Large Language Model for Targeted TSMP Design},\n  journal = {Polymer Chemistry},\n  volume  = {16},\n  number  = {45},\n  pages   = {4918--4933},\n  year    = {2025},\n  doi     = {10.1039/D5PY00921A}\n}"
   },
   {
     "title": "Generative Design of Thermoset Shape Memory Polymers Driven by Chemical Group: A Conditional Variational Autoencoder Approach",
@@ -24,7 +29,9 @@
     "year": "2025",
     "category": "Journal article",
     "doi": "10.1002/pol.20240649",
-    "summary": "We developed a conditional variational autoencoder to generate pairs of monomers. Conditioning on reactive chemical groups gave the model a way to incorporate compatibility while targeting glass-transition temperature and rubbery modulus."
+    "selected": true,
+    "summary": "We developed a conditional variational autoencoder to generate pairs of monomers. Conditioning on reactive chemical groups gave the model a way to incorporate compatibility while targeting glass-transition temperature and rubbery modulus.",
+    "bibtex": "@article{das2025generative,\n  author  = {Das, Borun and Peters, Andrew and Li, Guoqiang and Hei, Xiali},\n  title   = {Generative Design of Thermoset Shape Memory Polymers Driven by Chemical Group: A Conditional Variational Autoencoder Approach},\n  journal = {Journal of Polymer Science},\n  volume  = {63},\n  number  = {6},\n  pages   = {1334--1344},\n  year    = {2025},\n  doi     = {10.1002/pol.20240649}\n}"
   },
   {
     "title": "A Deep Learning Approach for Detecting Medical Face Masks on Human Faces in Response to COVID-19",
@@ -33,21 +40,23 @@
     "year": "2022",
     "category": "Conference paper",
     "doi": "10.1007/978-981-16-8129-5_111",
-    "summary": "We investigated whether a convolutional neural network could identify medical face masks in facial images. This conference paper grew out of my earlier work on image classification."
+    "summary": "We investigated whether a convolutional neural network could identify medical face masks in facial images. This conference paper grew out of my earlier work on image classification.",
+    "bibtex": "@inproceedings{das2022facemask,\n  author    = {Das, Borun and Hasan, Mahmud and Belal, Rafi},\n  title     = {A Deep Learning Approach for Detecting Medical Face Masks on Human Faces in Response to COVID-19},\n  booktitle = {11th International Conference on Robotics, Vision, Signal Processing and Power Applications},\n  publisher = {Springer},\n  pages     = {727--732},\n  year      = {2022},\n  doi       = {10.1007/978-981-16-8129-5_111}\n}"
   },
   {
     "title": "RePolyGen: Multi-Constraint Generation of Thermoset Shape-Memory Polymer Candidates Using Reward-Guided Language Models",
     "authors": "Borun Das, Andrew Peters, Guoqiang Li, and Xiali Hei",
     "venue": "MSEC 2027 · Abstract accepted, full paper under review",
-    "year": "2027 venue",
+    "year": "Under review",
     "category": "Under review",
+    "selected": true,
     "summary": "We studied how to guide a language model toward polymer candidates that satisfy chemical and property requirements simultaneously. We evaluated the candidates across several criteria to see which requirements the model could satisfy together."
   },
   {
     "title": "Capability Trade-offs and Constraint Handling in Reward-Guided LLM Generation: Lessons from Thermoset Shape-Memory Polymer Design",
     "authors": "Borun Das, Andrew Peters, Guoqiang Li, and Xiali Hei",
     "venue": "PAKDD 2027 · Submitted to the LLMs and Agentic AI in Data Science track",
-    "year": "2027 venue",
+    "year": "Under review",
     "category": "Under review",
     "summary": "We compared reward-guided training across language models of different sizes and evaluated candidates with a separate property predictor. We asked whether a higher training reward translated into better designs and how training compared with selecting among several sampled candidates."
   },
@@ -55,7 +64,7 @@
     "title": "Artificial Intelligence for Telesurgery: A Critical Review of Current Evidence, Integration Gaps, and Evaluation Priorities",
     "authors": "Borun Das, Mahmud Hasan, and Abir Nag Bulbul",
     "venue": "IEEE Transactions on Medical Robotics and Bionics",
-    "year": "2026",
+    "year": "Under review",
     "category": "Under review",
     "summary": "This review examines the evidence for AI in telesurgery, the challenges of integrating it into surgical workflows, and the evaluation needed to assess such systems under human oversight."
   },
@@ -63,7 +72,7 @@
     "title": "Reference-Free and Unpaired Quality Assessment in Medical Imaging: From Blind Perceptual Metrics to Distributional and Task-Aware Evaluation",
     "authors": "Mahmud Hasan and Borun Das",
     "venue": "Manuscript in preparation",
-    "year": "",
+    "year": "In prep",
     "category": "In preparation",
     "summary": "This review manuscript examines how to assess medical image quality when a matched reference image is unavailable. It considers what perceptual measures, dataset-level comparisons, and performance on a downstream task can each tell us."
   },
@@ -73,6 +82,7 @@
     "venue": "AISC · Oral presentation, Lafayette, Louisiana",
     "year": "2026",
     "category": "Presentation",
+    "highlight": "Oral",
     "summary": "In this oral presentation, I described how to evaluate a partial molecular design plan by generating several completions. Their outcomes provide feedback on decisions such as reaction family and flexibility before a final candidate is chosen."
   },
   {
@@ -81,6 +91,7 @@
     "venue": "LAMDA Symposium · Poster",
     "year": "2024",
     "category": "Presentation",
+    "highlight": "Poster",
     "summary": "This poster presented a conditional variational autoencoder for multi-monomer design. I described how specifying a chemical group can guide the generation of candidate building blocks for shape-memory polymers."
   },
   {
@@ -89,6 +100,7 @@
     "venue": "LAMDA Symposium · Poster",
     "year": "2023",
     "category": "Presentation",
+    "highlight": "Poster",
     "summary": "This poster explored recurrent neural networks for thermoset shape-memory polymers. It presented an early stage of my doctoral work on learning molecular representations for materials design."
   }
 ]
