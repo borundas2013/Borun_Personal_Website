@@ -46,34 +46,43 @@
   ],
   "projects": [
     [
-      "Process reward learning",
+      "Process Reward Learning for Constraint-Aware Molecular Design",
       "Generative AI",
-      "How can intermediate design decisions receive feedback when they have no ground-truth labels?",
-      "A planner chooses the reaction family, rigidity, functionality, flexibility, and composition. A completer generates candidates from each plan. I use their chemical validity and property alignment to estimate which decisions helped.",
+      "How can a model learn which intermediate chemistry decisions lead to viable monomer pairs?",
+      "I am developing a process-guided generative AI framework for designing two-monomer shape-memory polymers. The framework uses chemically constrained molecular completions to construct supervision automatically and evaluate intermediate design decisions.",
       [
         "From Planning Steps"
       ]
     ],
     [
-      "PolyPair",
-      "Materials learning",
-      "Which component interactions can a model recover from a sparsely measured set of pairs?",
-      "I investigate when measurements distinguish the effect of a single monomer from the effect of pairing it with another. I study how coverage and the choice of additional measurements affect that distinction.",
+      "Learning from Past Errors: Reliable Prediction Correction Beyond Input Similarity",
+      "Reliable machine learning",
+      "When does an error on a past prediction justify changing a new one?",
+      "I investigate when and why past prediction errors can improve or degrade predictions from existing machine learning models. My goal is to develop adaptive correction methods that recognize where a learned error pattern applies, how much to adjust a prediction, and when to keep the original prediction.",
       []
     ],
     [
-      "RePair-Gen",
-      "Generative AI",
-      "Can a model revise a candidate while preserving its reactive chemistry?",
-      "I am developing a dual-graph generative flow network for revising polymer building blocks. I also study whether revisions learned for one-way shape-memory polymers transfer to two-way systems.",
+      "Learning from Predictive Disagreement for Reliable Machine Learning",
+      "Reliable machine learning",
+      "What can a model learn from the ways predictors and information sources disagree?",
+      "I investigate how disagreement can reveal complementary knowledge, systematic limitations, and previously unrecognized predictive relationships. I explore how structured disagreement can provide additional supervision to improve learning and prediction reliability across scientific and engineering domains.",
       []
     ],
     [
-      "Physics-informed machine learning",
+      "Learning How Science Searches: Modeling Historical Search Behavior for Debiased Scientific Discovery",
+      "Scientific discovery",
+      "How do researchers' past choices shape which candidates a model recommends next?",
+      "I investigate how collective research decisions introduce selection bias into time-stamped scientific databases. I explore inverse reinforcement learning to recover historical search policies directly in design space, reduce the biases that machine learning models inherit, and identify feasible, underexplored candidates in drug discovery and materials science.",
+      []
+    ],
+    [
+      "Physics-Informed Neural Networks for Structural Dynamic Response Prediction",
       "Scientific evaluation",
-      "When does a physics-informed model reproduce the dynamics that matter?",
-      "I investigate forward structural-response predictions and their agreement with reference solutions, including long-horizon vibration and modal behavior.",
-      []
+      "How accurately can a model predict structural vibration when it learns from the governing equations?",
+      "I investigate how physics-informed neural networks incorporate governing physical equations into learning to predict vibration and dynamic response. I examine how to validate those predictions and assess their accuracy and reliability for structural engineering applications.",
+      [
+        "Beyond Governing-Equation"
+      ]
     ]
   ],
   "directions": [
