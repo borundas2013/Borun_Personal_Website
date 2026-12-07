@@ -268,20 +268,42 @@ contents.publications = header('Publications', 'Peer-reviewed journal articles, 
 
 contents.experience = header('Experience & Honors', 'Academic appointments, industry software engineering background, education, and fellowships.')
   + '<section class="section"><h2>Research appointments</h2>'
-  + row('Aug 2026 – present', 'Doctoral Completion Fellow · UL Lafayette', 'I study how generative models make design decisions when several constraints interact and experimental validation is expensive. Current projects examine process reward feedback, reaction-aware candidate revision, and learning from sparsely measured monomer pairs.')
-  + row('Jun 2023 – Jul 2026', 'Graduate Research Assistant · UL Lafayette', 'Developed conditional generative models and dialogue-based LLMs for two-monomer polymer design alongside predictors of glass-transition temperature and rubbery modulus, resulting in publications in Polymer Chemistry and Journal of Polymer Science.')
+  + `<article class="row"><span class="meta">Aug 2026 &ndash; Present</span><div>
+    <h3>Doctoral Completion Fellow</h3><p>University of Louisiana at Lafayette</p>
+    <ul>
+      <li>Conducting final-stage doctoral research on reliable generative, predictive, and decision-making AI under interacting constraints, imperfect feedback, and costly validation, using molecular and materials design as a primary testbed.</li>
+      <li>Developing process reward learning methods to evaluate intermediate design decisions in molecular generation and investigating their effectiveness in improving constraint satisfaction and candidate quality.</li>
+      <li>Investigating reliable prediction correction, learning from predictive disagreement, and historical search bias in scientific databases, alongside complementary research on the reliability of physics-informed prediction.</li>
+    </ul></div></article>`
+  + `<article class="row"><span class="meta">Jun 2023 &ndash; Jul 2026</span><div>
+    <h3>Graduate Research Assistant</h3><p>University of Louisiana at Lafayette</p>
+    <ul>
+      <li>Developed constraint-aware generative AI frameworks for inverse design of thermoset shape-memory polymers (TSMPs) using conditional variational autoencoders (CVAEs) and large language models (LLMs), resulting in two peer-reviewed publications in <em>Journal of Polymer Science</em> and <em>Polymer Chemistry</em>.</li>
+      <li>Built supervised and deep learning models to predict key TSMP properties, including glass-transition temperature (<i>T</i><sub>g</sub>) and rubbery modulus (<i>E</i><sub>r</sub>), from molecular structure.</li>
+      <li>Designed and evaluated multi-objective reinforcement learning strategies for aligning LLM-generated candidates with chemical validity, property, and novelty constraints. Investigated how reward formulation and model capability affect generation reliability, resulting in two manuscripts currently under review.</li>
+      <li>Explored tool-augmented multi-agent LLM workflows for iterative polymer design, candidate evaluation, and refinement.</li>
+    </ul></div></article>`
   + '</section><section class="section"><h2>Education</h2>'
-  + row('Expected May 2027', 'Ph.D. in Computer Science', 'University of Louisiana at Lafayette. Advised by Dr. Xiali Hei, studying reliable generative AI and scientific machine learning.')
-  + row('Dec 2024', 'M.S. in Computer Science', 'University of Louisiana at Lafayette. Completed with a 4.00 GPA under the supervision of Dr. Xiali Hei.')
-  + row('Apr 2013', 'B.Sc. in Computer Science and Engineering', 'Stamford University Bangladesh, Dhaka. Awarded six tuition waiver scholarships for the highest GPA in the department.')
+  + row('Expected May 2027', 'Ph.D. in Computer Science', 'University of Louisiana at Lafayette. Current GPA: 4.00/4.00. Advised by Dr. Xiali Hei, studying reliable generative AI and scientific machine learning.')
+  + row('Dec 2024', 'M.S. in Computer Science', 'University of Louisiana at Lafayette. GPA: 4.00/4.00. Advised by Dr. Xiali Hei.')
+  + row('Apr 2013', 'B.Sc. in Computer Science and Engineering', 'Stamford University Bangladesh, Dhaka. GPA: 3.72/4.00. Awarded six tuition waiver scholarships for the highest GPA in the department.')
   + '</section><section class="section" id="awards"><h2>Awards &amp; fellowships</h2>'
   + row('2026 – 2027', 'Doctoral Completion Fellowship', 'University of Louisiana at Lafayette · Supports final-year dissertation research.')
   + row('2023 – 2025', 'Academic Excellence Award', 'University of Louisiana at Lafayette · Awarded for three consecutive years for maintaining a 4.00 doctoral GPA.')
   + row('2023 & 2024', 'LAMDA Symposium Travel Award', 'Supported conference participation and research presentations.')
   + row('2009 – 2013', 'Tuition Waiver Scholarship', 'Stamford University Bangladesh · Six awards for achieving the highest departmental GPA.')
   + '</section><section class="section"><h2>Industry experience</h2>'
-  + row('Oct 2018 – Jul 2022', 'Senior Software Engineer · BJIT', 'Developed, reviewed, and tested features for Pocketalk, a multilingual translation platform, collaborating across Android and dedicated iOS teams within a mobile division of 25+ developers.')
-  + row('Feb 2014 – Sep 2016', 'Software Engineer · BJIT', 'Developed Android consumer utility applications (SuperBattery, SuperSpeed, SuperTools) for the Japanese market.')
+  + `<article class="row"><span class="meta">Oct 2018 &ndash; Jul 2022</span><div>
+    <h3>Senior Software Engineer</h3><p>Bangladesh Japan Information Technology (BJIT), Dhaka, Bangladesh</p>
+    <ul>
+      <li>Developed, reviewed, and manually tested features for <a href="https://pocketalk.com/">Pocketalk</a> within BJIT's mobile engineering division of 25+ developers. The division had six teams of four to five members each: three Android and three iOS teams. I contributed to multiple Android teams before joining a dedicated iOS team.</li>
+      <li>Worked on a multilingual translation platform that supported 92+ languages and integrated translation services from Google, Toshiba, Baidu, and Microsoft.</li>
+    </ul></div></article>
+    <article class="row"><span class="meta">Feb 2014 &ndash; Sep 2016</span><div>
+    <h3>Software Engineer</h3><p>Bangladesh Japan Information Technology (BJIT), Dhaka, Bangladesh</p>
+    <ul>
+      <li>Developed SuperBattery, SuperSpeed, and SuperTools, Android productivity apps for the Japanese consumer market that focused on device performance and everyday utilities.</li>
+    </ul></div></article>`
   + '</section>';
 
 contents['teaching-service'] = header('Teaching & Service', 'Graduate teaching, proposed electives, peer review, and academic community representation.')
