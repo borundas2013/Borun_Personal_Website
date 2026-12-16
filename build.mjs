@@ -261,7 +261,7 @@ contents.publications = header('Publications', 'Peer-reviewed journal articles, 
   + '<div class="pub-list">'
   + papers.map((p, i) => renderPublication(p, {
       showSummaryOpen: true,
-      anchorId: p.category === 'Presentation' && papers[i - 1]?.category !== 'Presentation' ? 'presentations' : '',
+      anchorId: p.category === 'Conference Abstracts and Presentations' && papers[i - 1]?.category !== p.category ? 'presentations' : '',
       groupAttr: p.category
     })).join('')
   + '</div>';

@@ -77,12 +77,21 @@
     "summary": "This review manuscript examines how to assess medical image quality when a matched reference image is unavailable. It considers what perceptual measures, dataset-level comparisons, and performance on a downstream task can each tell us."
   },
   {
+    "title": "Knowing About a Place Is Not Knowing What Works There: Generative AI Advice Across Shifting Environments",
+    "authors": "Borun Das",
+    "venue": "11th Annual Global Souths Conference, University of Louisiana at Lafayette, March 4–6, 2027",
+    "year": "2027",
+    "category": "Conference Abstracts and Presentations",
+    "highlight": "Abstract submitted",
+    "summary": "This abstract asks how changes in local conditions affect the usefulness of AI-generated advice. It considers when a system has enough information to make a recommendation and when it should ask for more context."
+  },
+  {
     "title": "From Planning Steps to Candidate Polymers: Completion-Based Process Rewards for Property-Constrained TSMP Generation",
     "authors": "Borun Das, Andrew Peters, Guoqiang Li, and Xiali Hei",
     "venue": "AISC · Oral presentation, Lafayette, Louisiana",
     "year": "2026",
-    "category": "Presentation",
-    "highlight": "Oral",
+    "category": "Conference Abstracts and Presentations",
+    "highlight": "Oral presentation",
     "summary": "In this oral presentation, I described how to evaluate a partial molecular design plan by generating several completions. Their outcomes provide feedback on decisions such as reaction family and flexibility before a final candidate is chosen."
   },
   {
@@ -90,8 +99,7 @@
     "authors": "Borun Das, Guoqiang Li, and Xiali Hei",
     "venue": "LAMDA Symposium · Poster",
     "year": "2024",
-    "category": "Presentation",
-    "highlight": "Poster",
+    "category": "Poster Presentations",
     "summary": "This poster presented a conditional variational autoencoder for multi-monomer design. I described how specifying a chemical group can guide the generation of candidate building blocks for shape-memory polymers."
   },
   {
@@ -99,8 +107,7 @@
     "authors": "Borun Das, Guoqiang Li, and Xiali Hei",
     "venue": "LAMDA Symposium · Poster",
     "year": "2023",
-    "category": "Presentation",
-    "highlight": "Poster",
+    "category": "Poster Presentations",
     "summary": "This poster explored recurrent neural networks for thermoset shape-memory polymers. It presented an early stage of my doctoral work on learning molecular representations for materials design."
   }
 ]
