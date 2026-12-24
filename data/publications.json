@@ -2,13 +2,13 @@
   {
     "title": "Beyond Governing-Equation Residuals: Verification and Validation of Physics-Informed Neural Networks for Forward Structural-Dynamic Response Prediction",
     "authors": "Borun Das and Abir Nag Bulbul",
-    "venue": "Frontiers in Mechanical Engineering · Volume 12",
+    "venue": "Frontiers in Mechanical Engineering · Volume 12, article 1979675",
     "year": "2026",
     "category": "Journal article",
     "doi": "10.3389/fmech.2026.1979675",
     "selected": true,
     "summary": "We reviewed how researchers verify and validate physics-informed neural networks for structural vibration. We examined evidence that matters to an engineer using the prediction, including whether the model reproduces vibration frequencies and stays accurate over time.",
-    "bibtex": "@article{das2026beyond,\n  author  = {Das, Borun and Bulbul, Abir Nag},\n  title   = {Beyond Governing-Equation Residuals: Verification and Validation of Physics-Informed Neural Networks for Forward Structural-Dynamic Response Prediction},\n  journal = {Frontiers in Mechanical Engineering},\n  volume  = {12},\n  year    = {2026},\n  doi     = {10.3389/fmech.2026.1979675}\n}"
+    "bibtex": "@article{das2026beyond,\n  author  = {Das, Borun and Bulbul, Abir Nag},\n  title   = {Beyond Governing-Equation Residuals: Verification and Validation of Physics-Informed Neural Networks for Forward Structural-Dynamic Response Prediction},\n  journal = {Frontiers in Mechanical Engineering},\n  volume  = {12},\n  pages   = {1979675},\n  year    = {2026},\n  doi     = {10.3389/fmech.2026.1979675}\n}"
   },
   {
     "title": "Prompt2Poly: Ask, Specify, Create — A Dialogue-Based Large Language Model for Targeted TSMP Design",
@@ -82,13 +82,13 @@
     "venue": "11th Annual Global Souths Conference, University of Louisiana at Lafayette, March 4–6, 2027",
     "year": "2027",
     "category": "Conference Abstracts and Presentations",
-    "highlight": "Abstract submitted",
+    "highlight": "Submitted, under review",
     "summary": "This abstract asks how changes in local conditions affect the usefulness of AI-generated advice. It considers when a system has enough information to make a recommendation and when it should ask for more context."
   },
   {
     "title": "From Planning Steps to Candidate Polymers: Completion-Based Process Rewards for Property-Constrained TSMP Generation",
     "authors": "Borun Das, Andrew Peters, Guoqiang Li, and Xiali Hei",
-    "venue": "AISC · Oral presentation, Lafayette, Louisiana",
+    "venue": "Conference on Advances in Interdisciplinary Statistics and Combinatorics (AISC 2026), University of Louisiana at Lafayette, October 2026",
     "year": "2026",
     "category": "Conference Abstracts and Presentations",
     "highlight": "Oral presentation",

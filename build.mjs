@@ -18,7 +18,7 @@ const SITE = {
     scholar: 'https://scholar.google.com/citations?user=mGJRhLkAAAAJ',
     linkedin: 'https://www.linkedin.com/in/borun-das/',
     github: '', // Optional: e.g. 'https://github.com/your-username'
-    orcid: ''   // Optional: e.g. 'https://orcid.org/0000-0000-0000-0000'
+    orcid: 'https://orcid.org/0009-0006-9107-1059'
   }
 };
 
@@ -191,7 +191,7 @@ contents.index = `<section class="hero">
     <h1>${SITE.name}</h1>
     <p class="role">${SITE.role}</p>
     <p class="affiliation">${SITE.affiliation}</p>
-    <p class="summary">I develop and evaluate reliable generative AI and reinforcement learning methods for scientific discovery, studying how models design materials under interacting constraints and costly validation.</p>
+    <p class="summary">I study reliable machine learning and AI for science. Using molecular and materials design as my primary testbed, I investigate when feedback helps models generate better candidates and how to check their predictions independently.</p>
     <div class="seeking">
       <strong>Seeking a postdoctoral position (Expected Ph.D.: May 2027)</strong><br>
       Interested in research groups working on reliable generative AI, reinforcement learning, LLM evaluation, and scientific machine learning.
@@ -209,8 +209,8 @@ contents.index = `<section class="hero">
 <section class="section" aria-labelledby="about-me">
   <h2 id="about-me">About</h2>
   <div class="biography">
-    <p>I am a Doctoral Completion Fellow and Ph.D. candidate in the Center for Advanced Computer Studies at the <a href="https://louisiana.edu/">University of Louisiana at Lafayette</a>, advised by <a href="https://www.xialihei.com/">Dr. Xiali Hei</a>. My research focuses on <strong>reliable generative AI and machine learning for scientific discovery</strong>—specifically in settings with interacting constraints, imperfect feedback, sparse data, and expensive experimental validation.</p>
-    <p>Working closely with <a href="https://www.lsu.edu/eng/mie/people/faculty/li.php">Dr. Guoqiang Li</a> (Louisiana State University) and <a href="https://www2.latech.edu/~apeters/index.html">Dr. Andrew Peters</a> (Louisiana Tech University), I use thermoset shape-memory polymers as a primary testbed to investigate process reward learning, reward-guided LLMs, conditional generative models, and independent verification. This work has appeared in <em>Polymer Chemistry</em> (selected for the front cover), <em>Journal of Polymer Science</em>, and <em>Frontiers in Mechanical Engineering</em>.</p>
+    <p>I am a Doctoral Completion Fellow and Ph.D. candidate in the Center for Advanced Computer Studies at the <a href="https://louisiana.edu/">University of Louisiana at Lafayette</a>, advised by <a href="https://www.xialihei.com/">Dr. Xiali Hei</a>. I study how generative and predictive models behave when design constraints interact, feedback is imperfect, and experiments are costly.</p>
+    <p>Working closely with <a href="https://www.lsu.edu/eng/mie/people/faculty/li.php">Dr. Guoqiang Li</a> (Louisiana State University) and <a href="https://www2.latech.edu/~apeters/index.html">Dr. Andrew Peters</a> (Louisiana Tech University), I use thermoset shape-memory polymers as a primary testbed to investigate process reward learning, reward-guided LLMs, conditional generative models, and independent verification. Our polymer studies appeared in <em>Journal of Polymer Science</em> and <em>Polymer Chemistry</em>, which featured Prompt2Poly on its front cover. In a separate review in <em>Frontiers in Mechanical Engineering</em>, Abir Nag Bulbul and I examined how researchers validate physics-informed models of structural vibration.</p>
     <p>Before my Ph.D., I spent roughly six years as a <a href="experience.html">software engineer</a> building mobile systems in multidisciplinary teams, and I earned my M.S. in Computer Science (4.00 GPA) from UL Lafayette and B.Sc. in Computer Science and Engineering from <a href="https://www.stamforduniversity.edu.bd/">Stamford University Bangladesh</a>.</p>
   </div>
   <div class="interest-tags" aria-label="Research interests">
@@ -241,20 +241,20 @@ contents.index = `<section class="hero">
   ${newsEntries(news.slice(0, 4))}
 </section>`;
 
-const projectCards = research.projects.map(([title, category, question, description, refs]) =>
-  `<article class="entry" data-group="${esc(category)}"><details><summary><h3>${esc(title)}</h3><span>${esc(question)}</span></summary><p>${esc(description)}</p>${relatedWork(refs)}</details></article>`
+const projectCards = research.projects.map(([title, category, question, description, refs, status]) =>
+  `<article class="entry" data-group="${esc(category)}"><details><summary><h3>${esc(title)}</h3><span class="meta">${esc(status)}</span><span>${esc(question)}</span></summary><p>${esc(description)}</p>${relatedWork(refs)}</details></article>`
 ).join('');
 
 contents.research = header('Research', 'I study reliable generative AI, reinforcement learning, and scientific machine learning. Materials design provides a rigorous testbed for how models make decisions when constraints interact, feedback is imperfect, and validation is expensive.')
-  + '<section class="research-section"><h2>Core research themes</h2><div class="theme-grid">'
+  + '<section class="research-section"><h2>Core research themes</h2><p>I use PyTorch and Hugging Face Transformers to train models on LONI GPUs, and RDKit to check the chemistry of generated candidates.</p><div class="theme-grid">'
   + research.themes.map(([title, q]) => `<article><h3>${esc(title)}</h3><p>${esc(q)}</p></article>`).join('') + '</div></section>'
   + '<section class="research-section"><h2>Key contributions</h2><div class="contribution-grid">'
   + research.contributions.map(([title, desc, refs]) => `<article><h3>${esc(title)}</h3><p>${esc(desc)}</p>${relatedWork(refs)}</article>`).join('') + '</div></section>'
-  + '<section class="research-section"><h2>Current projects</h2>'
+  + '<section class="research-section"><h2>Current and emerging research</h2>'
   + filters(research.projects.map(([, category]) => ({ category })), 'All projects') + projectCards + '</section>'
-  + '<section class="research-section"><h2>Emerging directions</h2>'
+  + '<section class="research-section"><h2>Broader research interests</h2>'
   + research.directions.map(([title, desc, refs]) => `<details class="direction"><summary>${esc(title)}</summary><p>${esc(desc)}</p>${relatedWork(refs)}</details>`).join('') + '</section>'
-  + '<section class="research-section"><h2>Grants &amp; academic service</h2><p>I contributed AI methodology sections to multi-institutional proposals submitted to NSF and the U.S. Department of Energy addressing AI-driven materials discovery (including two-way shape-memory polymers and vitrimers), with Dr. Xiali Hei serving as co-principal investigator.</p><p>I have reviewed for <em>ACM Transactions on Computing for Healthcare</em>, <em>Cleaner Materials</em>, and the 25th IEEE International Conference on Machine Learning and Applications (ICMLA), and served as a LAMDA campus representative. <a href="teaching-service.html#service">View academic service</a></p></section>';
+  + '<section class="research-section"><h2>Grants &amp; academic service</h2><p>I contributed AI methodology sections to multi-institutional proposals submitted to NSF and the U.S. Department of Energy addressing AI-driven materials discovery (including two-way shape-memory polymers and vitrimers), with Dr. Xiali Hei serving as co-principal investigator.</p><p>I have reviewed for the National Conference on Undergraduate Research, <em>ACM Transactions on Computing for Healthcare</em>, <em>Cleaner Materials</em>, and the 25th IEEE International Conference on Machine Learning and Applications (ICMLA), and served as a LAMDA campus representative. <a href="teaching-service.html#service">View academic service</a></p></section>';
 
 contents.publications = header('Publications', 'Peer-reviewed journal articles, conference proceedings, manuscripts under review, and research presentations.')
   + filters(papers, 'All work')
@@ -273,14 +273,17 @@ contents.experience = header('Experience & Honors', 'Academic appointments, indu
     <ul>
       <li>Conducting final-stage doctoral research on reliable generative, predictive, and decision-making AI under interacting constraints, imperfect feedback, and costly validation, using molecular and materials design as a primary testbed.</li>
       <li>Developing process reward learning methods to evaluate intermediate design decisions in molecular generation and investigating their effectiveness in improving constraint satisfaction and candidate quality.</li>
-      <li>Investigating reliable prediction correction, learning from predictive disagreement, and historical search bias in scientific databases, alongside complementary research on the reliability of physics-informed prediction.</li>
+      <li>Investigating when past prediction errors justify revising a prediction and whether disagreement among models provides useful evidence for that decision.</li>
     </ul></div></article>`
   + `<article class="row"><span class="meta">Jun 2023 &ndash; Jul 2026</span><div>
     <h3>Graduate Research Assistant</h3><p>University of Louisiana at Lafayette</p>
     <ul>
       <li>Developed constraint-aware generative AI frameworks for inverse design of thermoset shape-memory polymers (TSMPs) using conditional variational autoencoders (CVAEs) and large language models (LLMs), resulting in two peer-reviewed publications in <em>Journal of Polymer Science</em> and <em>Polymer Chemistry</em>.</li>
+      <li>Generated 22 novel polymer formulations that passed computational chemical-validity checks.</li>
       <li>Built supervised and deep learning models to predict key TSMP properties, including glass-transition temperature (<i>T</i><sub>g</sub>) and rubbery modulus (<i>E</i><sub>r</sub>), from molecular structure.</li>
-      <li>Designed and evaluated multi-objective reinforcement learning strategies for aligning LLM-generated candidates with chemical validity, property, and novelty constraints. Investigated how reward formulation and model capability affect generation reliability, resulting in two manuscripts currently under review.</li>
+      <li>Compared supervised fine-tuning and reward-guided reinforcement learning across 1B, 7B, and 20B language models. The trade-offs depended on model capability, with no consistent improvement in independently assessed property alignment. Two manuscripts are under review.</li>
+      <li>Collaborators tested an 80:20 by-mass BisGMA&ndash;TAIC formulation based on an AI-proposed system. They measured a glass-transition temperature of 112.8 &deg;C and a rubbery modulus of 30.2 MPa against targets of 100 &deg;C and 28 MPa. The mass ratio differed from the model-selected molar ratio.</li>
+      <li>I predicted a glass-transition temperature of 88 &deg;C for a thiol&ndash;ene network using machine learning. My collaborators ran molecular dynamics simulations and obtained a rate-adjusted estimate of 82 &deg;C on a dynamic mechanical analysis basis (range 62&ndash;92 &deg;C).</li>
       <li>Explored tool-augmented multi-agent LLM workflows for iterative polymer design, candidate evaluation, and refinement.</li>
     </ul></div></article>`
   + '</section><section class="section"><h2>Education</h2>'
@@ -298,6 +301,7 @@ contents.experience = header('Experience & Honors', 'Academic appointments, indu
     <ul>
       <li>Developed, reviewed, and manually tested features for <a href="https://pocketalk.com/">Pocketalk</a> within BJIT's mobile engineering division of 25+ developers. The division had six teams of four to five members each: three Android and three iOS teams. I contributed to multiple Android teams before joining a dedicated iOS team.</li>
       <li>Worked on a multilingual translation platform that supported 92+ languages and integrated translation services from Google, Toshiba, Baidu, and Microsoft.</li>
+      <li>Mentored interns and junior developers through code reviews, debugging, and feedback on their implementation choices.</li>
     </ul></div></article>
     <article class="row"><span class="meta">Feb 2014 &ndash; Sep 2016</span><div>
     <h3>Software Engineer</h3><p>Bangladesh Japan Information Technology (BJIT), Dhaka, Bangladesh</p>
@@ -311,6 +315,9 @@ contents['teaching-service'] = header('Teaching & Service', 'Graduate teaching, 
   + row('Aug 2022 – May 2023', 'Graduate Teaching Assistant · UL Lafayette', 'Supported approximately 30 students per semester through in-class assistance, weekly office hours, grading, and actionable written feedback.')
   + row('Course', 'Advanced C# Programming', 'Guided students during office hours by decomposing incomplete programs into testable components with explicit inputs and outputs.')
   + row('Course', 'Networking in Java', 'Helped students trace network program behavior against assignment specifications and reason through debugging fixes.')
+  + '</section><section class="section"><h2>Teaching and mentoring experience</h2>'
+  + row('UL Lafayette', 'Informal Undergraduate Research Guidance', 'Provided informal guidance to undergraduate students developing a demonstration application with a large language model.')
+  + row('Grades 8–10', 'Coaching Center Instructor', 'Taught mathematics, physics, and chemistry for two years, helping students develop quantitative problem-solving skills.')
   + '</section><section class="section"><h2>Proposed courses</h2>'
   + row('Proposed elective', 'Reliable Generative AI Systems', 'Hands-on evaluation of generative models on independently verifiable tasks, comparing sampling, revision, and failure modes across generated outputs.')
   + row('Proposed elective', 'AI for Science', 'Framing scientific prediction and inverse design problems, building baselines, diagnosing generalization failures, and prioritizing candidates for experimental validation.')
@@ -321,7 +328,10 @@ contents['teaching-service'] = header('Teaching & Service', 'Graduate teaching, 
   + '<li><h3>IEEE International Conference on Machine Learning and Applications (25th ICMLA)</h3><p class="meta">Conference reviewer · 2026</p><p>Reviewed submissions for the special session on Anomaly Detection in Complex and Evolving Systems.</p></li>'
   + '</ul></section><section class="section"><h2>Outreach &amp; representation</h2>'
   + row('March 2026', 'Volunteer Proctor · District Literary Rally', 'Supervised regional high school subject competition testing sessions at the University of Louisiana at Lafayette.')
-  + row('Jun 2023 – Jun 2025', 'Campus Representative · Louisiana Materials Design Alliance (LAMDA)', 'Connected UL Lafayette faculty and student organizations with LAMDA initiatives, events, and materials research opportunities.')
+  + row('Jun 2023 – Jun 2025', 'Campus Representative · Louisiana Materials Design Alliance (LAMDA)', 'Connected UL Lafayette faculty and student organizations with LAMDA initiatives, events, and materials research opportunities. Represented student perspectives in alliance discussions and encouraged broader participation.')
+  + '</section><section class="section"><h2>Professional memberships</h2>'
+  + row('2025 to present', 'Phi Kappa Phi Honor Society', 'Member')
+  + row('2023 to present', 'IEEE', 'Member')
   + '</section>';
 
 contents.news = header('News', 'Publications, presentations, fellowships, peer review, and academic milestones.') + newsEntries(news);
