@@ -147,12 +147,12 @@ function renderPublication(p, opts = {}) {
     : '';
 
   return `<article class="pub-item"${anchorId ? ` id="${anchorId}"` : ''}${groupAttr ? ` data-group="${esc(groupAttr)}"` : ''}>`
-    + `<div class="pub-year">${esc(p.year || '')}</div>`
+    + `<div class="pub-year">${esc(p.category === 'Under review' ? p.category : (p.year || ''))}</div>`
     + `<div id="${paperId(p)}">`
     + `<div class="pub-badges">${badges}</div>`
     + `<h3 class="pub-title">${paperTitle(p)}</h3>`
     + `<p class="pub-authors">${boldAuthor(p.authors)}</p>`
-    + `<p class="pub-venue">${esc(p.venue)}</p>`
+    + `<p class="pub-venue">${esc(p.venue)}${p.category === 'Under review' && /^\d{4}$/.test(p.year) ? `, ${esc(p.year)}` : ''}</p>`
     + (pills.length ? `<div class="pub-actions">${pills.join('')}</div>` : '')
     + summaryBlock
     + bibtexBlock
