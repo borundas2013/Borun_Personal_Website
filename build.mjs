@@ -101,9 +101,12 @@ const eyebrow = text => `<span class="eyebrow">${text}</span>`;
 const header = (title, desc) => `<header class="intro"><h1>${title}</h1><p>${desc}</p></header>`;
 const row = (date, title, detail) => `<article class="row"><span class="meta">${esc(date)}</span><div><h3>${esc(title)}</h3><p>${esc(detail)}</p></div></article>`;
 
-const filters = (items, allLabel) => {
+const filters = (items, allLabel, retainedCategories = []) => {
   const counts = new Map();
   for (const item of items) counts.set(item.category, (counts.get(item.category) || 0) + 1);
+  for (const category of retainedCategories) {
+    if (!counts.has(category)) counts.set(category, 0);
+  }
   return `<div class="filters" aria-label="Filter entries">`
     + `<button data-filter="" aria-pressed="true">${esc(allLabel)} (${items.length})</button>`
     + [...counts.entries()].map(([cat, n]) => `<button data-filter="${esc(cat)}" aria-pressed="false">${esc(cat)} (${n})</button>`).join('')
@@ -257,7 +260,7 @@ contents.research = header('Research', 'I study reliable generative AI, reinforc
   + '<section class="research-section"><h2>Grants &amp; academic service</h2><p>I contributed AI methodology sections to multi-institutional proposals submitted to NSF and the U.S. Department of Energy addressing AI-driven materials discovery (including two-way shape-memory polymers and vitrimers), with Dr. Xiali Hei serving as co-principal investigator.</p><p>I have reviewed for the National Conference on Undergraduate Research, <em>ACM Transactions on Computing for Healthcare</em>, <em>Cleaner Materials</em>, and the 25th IEEE International Conference on Machine Learning and Applications (ICMLA), and served as a LAMDA campus representative. <a href="teaching-service.html#service">View academic service</a></p></section>';
 
 contents.publications = header('Publications', 'Peer-reviewed journal articles, conference proceedings, manuscripts under review, and research presentations.')
-  + filters(papers, 'All work')
+  + filters(papers, 'All work', ['In preparation'])
   + '<div class="pub-list">'
   + papers.map((p, i) => renderPublication(p, {
       showSummaryOpen: true,

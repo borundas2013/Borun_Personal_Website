@@ -69,12 +69,12 @@
     "summary": "This review examines the evidence for AI in telesurgery, the challenges of integrating it into surgical workflows, and the evaluation needed to assess such systems under human oversight."
   },
   {
-    "title": "Reference-Free and Unpaired Quality Assessment in Medical Imaging: From Blind Perceptual Metrics to Distributional and Task-Aware Evaluation",
-    "authors": "Mahmud Hasan and Borun Das",
-    "venue": "Manuscript in preparation",
-    "year": "In prep",
-    "category": "In preparation",
-    "summary": "This review manuscript examines how to assess medical image quality when a matched reference image is unavailable. It considers what perceptual measures, dataset-level comparisons, and performance on a downstream task can each tell us."
+    "title": "Reference-Free and Unpaired Quality Assessment in Medical Imaging: From Blind Perceptual Metrics to Distributional, Task- and Representation-Aware Evaluation",
+    "authors": "Mahmud Hasan, Borun Das, and Mahmoud R. El-Sakka",
+    "venue": "Electronics",
+    "year": "2026",
+    "category": "Under review",
+    "summary": "How can we assess a medical image when a pristine image of the same patient is unavailable? We distinguish methods that score a single image from those that compare groups of images using an independent reference cohort. We describe how to combine physical and perceptual checks with tests of clinical task performance and the robustness of learned representations, depending on whether a clinician or an AI system will use the image."
   },
   {
     "title": "Knowing About a Place Is Not Knowing What Works There: Generative AI Advice Across Shifting Environments",
